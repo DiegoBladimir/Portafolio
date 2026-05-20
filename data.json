@@ -1,0 +1,100 @@
+{
+  "hero": {
+    "title": "Hola, soy José Maximiliano Jaramillo Sanchez "
+  },
+  "about": {
+    "title": "Acerca de Mí",
+    "text": "Soy una persona alegre y curiosa, con una gran pasión por los videojuegos. Disfruto perderme en nuevos mundos, aprender de sus mecánicas y luego llevar esas ideas a la programación. Me gusta estar para los demás: escuchar, apoyar y buscar soluciones cuando enfrentan problemas. Desde siempre he soñado con crear mi propio videojuego, y cada línea de código me acerca un poco más a hacerlo realidad."
+  },
+
+  "frase": [
+    {
+      "title": "Me gusta jugar con las personas, divertirme y aprender.",
+      "subtitle": ""
+    },
+    {
+      "title": "Actualmente estoy aprendiendo a programar en Roblox, creando experiencias interactivas dentro de Roblox Studio donde combino mi creatividad con la lógica mediante scripts en Lua. Me gusta diseñar mapas, sistemas de juego y mecánicas como obbys y desafíos para los jugadores. A medida que avanzo, también exploro conceptos básicos de inteligencia artificial para integrarlos en mis juegos, como NPC que reaccionan al jugador, sistemas automáticos y animaciones más dinámicas. Mi objetivo es crear experiencias dentro de Roblox que sean divertidas, inteligentes y cada vez más interactivas. 🎮",
+      "subtitle": ""
+    }
+  ],
+
+
+  "skills": {
+    "title": "HABILIDADES",
+    "codeSoftware": [
+      { "name": "ROBLOX", "icon": "imagenes/icons/roblox.png" }
+      
+    ],
+    "aptitudes": [
+      { "name": "Creatividad", "icon": "fa-solid fa-palette" },
+      { "name": "Comunicación", "icon": "fa-solid fa-comment" },
+      { "name": "Honestidad", "icon": "fa-solid fa-heart" },
+      { "name": "Proactividad", "icon": "fa-solid fa-bolt" },
+      { "name": "Responsabilidad", "icon": "fa-solid fa-medal" },
+      { "name": "Trabajo en equipo", "icon": "fa-solid fa-users" }
+    ]
+  },
+
+  "experiencia": [
+    {
+      "title": "Curso de Programación Roblox ",
+      "year": "2026",
+      "image": "imagenes/certificados/certificado-roblox.png",
+      "tools": ["Diseño 3D, Programación LUA, NPC's, Interfaces Gráficas, Propiedades, Lógica"],
+      "description": "En este curso, aprendí a programar mientras daba vida a mis propios mundos en 3D. A través de Roblox Studio, desarrolle mi creatividad y pensamiento lógico al diseñar escenarios, construir objetos con herramientas de modelado 3D y programar mecánicas de juego usando Lua, el lenguaje que mueve Roblox. Cada clase combine diseño, lógica y juegos de forma divertida y práctica, creando videojuegos originales paso a paso.",
+      "accomplishments": "Ganador: Al Mejor de Emprendimiento "
+    }
+    
+  ],
+
+  "proyectos": {
+    "description": "Las principales áreas en las que me desempeño son Desarrollo de Videojuegos en Roblox. Conoce algunos de mis proyectos favoritos a continuación.",
+    "items": [
+      {
+        "category": "Roblox",
+        "title": "ICE Tower Of Hell",
+        "description": "Es muy divertido y fácil de pasar.  Próximamente nuevos niveles :)",
+        "image": "imagenes/proyectos/tower.png",
+        "link": "https://www.roblox.com/es/games/139187108013110/ICE-Tower-Of-Hell#!/game-instances"
+      },
+      {
+        "category": "Roblox",
+        "title": "Forest Obby",
+        "description": "Un obby lleno de diversión y con más de 30 niveles ",
+        "image": "imagenes/proyectos/obby.png",
+        "link": "https://www.roblox.com/es/games/119693617408110/Forest-obby"
+      },
+      {
+        "category": "Roblox",
+        "title": "Carreras en las Montañas",
+        "description": "Una carrera espectacular con muchos obstaculos diviertete mucho.",
+        "image": "imagenes/proyectos/carreras.png",
+        "link": "https://www.roblox.com/es/games/136891063817653/carreras-en-las-monta-as"
+      }, 
+      {
+        "category": "Roblox",
+        "title": "Tycoon del Futuro",
+        "description": "Este es mi proyecto de graduación, es un Tycoon del Futuro muy divertido  ",
+        "image": "imagenes/proyectos/graduacion.png",
+        "link": "https://www.roblox.com/es/games/139175504663712/Tycoon-del-Futuro"
+      }
+    ]
+  },
+
+  "testimonios": [
+    {
+      "text": "Max ha mostrado mucho entusiasmo durante el desarrollo de sus proyectos. Se destaca por su interés en aprender programación, probar nuevas ideas y mejorar sus juegos en cada clase. Además, demuestra curiosidad, creatividad y una excelente disposición para superar retos y encontrar soluciones mientras programa.",
+      "cliente": "Angela E.",
+      "cargo": "Tutor en Punto Code",
+      "image": "imagenes/recomendaciones/companero.png"
+    },
+    {
+      "text": "Max se ha destacado por su actitud positiva y participación activa en cada clase. Disfruta crear y mejorar sus proyectos, demuestra interés por aprender cosas nuevas y trabaja con dedicación para lograr sus objetivos. Su creatividad y esfuerzo le han permitido avanzar con seguridad en el mundo de la programación.",
+      "cliente": "Alejandra L.",
+      "cargo": "Directora en Punto Code",
+      "image": "imagenes/recomendaciones/companero.png"
+    }
+  ]
+
+
+}
